@@ -4,4 +4,4 @@ PHOEBE requires pre-loading some information about the optical probe to monitor 
 
 * loading a TXT file containing all 3D locations created with the user-friendly point-and-click tool [NIRSite](https://support.nirx.de/software) by NIRx (login required to download).
 
-* creating a new layout by using the point-and-click placement tool available in the menu Probe->Create.
+* creating a new layout by digitizing optodes and fiducial points using Polhemus Patriot.
