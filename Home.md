@@ -42,7 +42,7 @@ In addition, PHOEBE can be interfaced with **Polhemus Patriot** for a [guided di
 
 # Table of Contents
 
-* [Installation and First Time Use](wiki/Installation)
+* [Installation and First Time Use](Installation)
 * [Loading an fNIRS probe](wiki/Loading an fNIRS optical probe)
 * [Monitoring Scalp Coupling of fNIRS Optodes](Monitoring)
 * [Digitizing Optodes with Polhemus Patriot](Digitization)
