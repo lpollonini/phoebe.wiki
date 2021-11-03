@@ -2,6 +2,6 @@ PHOEBE requires pre-loading some information about the optical probe to monitor 
 
 * loading a TXT file containing all 3D locations formatted according to [Homer/AtlasViewer](http://homer-fnirs.org/faq/) (i.e., the typical ***digpts.txt***) 
 
-* loading a TXT file containing all 3D locations created with the user-friendly point-and-click tool NIRSite by NIRx.
+* loading a TXT file containing all 3D locations created with the user-friendly point-and-click tool [NIRSite](https://support.nirx.de/software) by NIRx (login required to download).
 
 * creating a new layout by using the point-and-click placement tool available in the menu Probe->Create.
