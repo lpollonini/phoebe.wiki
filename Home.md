@@ -2,7 +2,8 @@
 
 **PHOEBE** (Placing Headgear Optodes Efficiently Before Experiment) is a MATLAB GUI application that measures and displays **the optical coupling between fNIRS optodes and the scalp of a subject in real time**.
 
-The primary goal of PHOEBE is to help the experimenter optimize signal quality of fNIRS headgear in a time efficient manner **prior to** an fNIRS recording. For an assessment of data quality **after** recordings, please take a look at [QT-NIRS](https://github.com/lpollonini/qt-nirs). Both PHOEBE and QT-NIRS share the same quality assessment metrics (Scalp Coupling Index and Peak Spectral Power).
+The primary goal of PHOEBE is to help the experimenter optimize signal quality of fNIRS headgear in a time efficient manner **prior to** an fNIRS recording. For an assessment of data quality **after** recordings, please take a look at its sister project [QT-NIRS](https://github.com/lpollonini/qt-nirs).
+Both PHOEBE and QT-NIRS share the same quality assessment metrics (**Scalp Coupling Index** and **Peak Spectral Power**).
  
 Details on the methods used to quantify the scalp-optode coupling is described in the paper linked at the bottom of this page.
 
