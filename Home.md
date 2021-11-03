@@ -66,10 +66,10 @@ PHOEBE requires pre-loading some information about the optical probe to monitor 
 
 After fitting the participant with an fNIRS headgear with geometrical layout consistent with the probe loaded in PHOEBE, the quality of the incoming fNIRS can be measured and monitored in real time.
 
-### Start data collection
+### Using fNIRS instrument software
 PHOEBE captures data streamed by any fNIRS instrument via LSL.  It is critical that users stream either **raw** or **optical density (OD)** data, in addition to any other measures of interest (e.g., HbO/HbR, EEG, accelerometer/gyro, etc.). To setup LSL streaming, please refer to the operating manual of the instrument, and start streaming (either as a data preview or recording) to enable PHOEBE monitoring fNIRS signals.
 
-###
+### Using PHOEBE
 
 Launch PHOEBE and click the START MONITOR button on the Monitor panel. All optodes are now colored according to the following scheme:
 
