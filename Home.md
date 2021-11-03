@@ -64,14 +64,23 @@ PHOEBE requires pre-loading some information about the optical probe to monitor 
 
 ## Monitoring Quality of fNIRS Data
 
-After fitting the participant with an fNIRS headgear with geometrical layout consistent with the probe loaded in PHOEBE, the quality of the incoming fNIRS can be measured and monitored in real time.
+After fitting the participant with an fNIRS headgear with geometrical layout consistent with the probe loaded in PHOEBE, the quality of the incoming fNIRS can be measured and monitored in real time. 
 
-### Using fNIRS instrument software
+### Setting the fNIRS instrument software
 PHOEBE captures data streamed by any fNIRS instrument via LSL.  It is critical that users stream either **raw** or **optical density (OD)** data, in addition to any other measures of interest (e.g., HbO/HbR, EEG, accelerometer/gyro, etc.). To setup LSL streaming, please refer to the operating manual of the instrument, and start streaming (either as a data preview or recording) to enable PHOEBE monitoring fNIRS signals.
+
 
 ### Using PHOEBE
 
-Launch PHOEBE and click the START MONITOR button on the Monitor panel. All optodes are now colored according to the following scheme:
+PHOEBE can measure data quality at the optodes level or, more traditionally, at the optical channel level. Either modality can be selected on the left panel prior to starting monitoring.
+
+Please note that PHOEBE monitors all optical channels defined and streamed by the fNIRS instrument, and not based on probe information pre-loaded in PHOEBE which only contain the location of all optodes necessary to display the assessment of data quality.  
+
+After setting the preferred parameters, launch PHOEBE and click the START MONITOR button on the Monitor panel.
+
+#### Optode-level Quality
+
+All optodes are now colored according to the following scheme:
 
 * GREEN (sufficient scalp coupling): these optodes do not need to be adjusted.
 
@@ -82,6 +91,10 @@ Launch PHOEBE and click the START MONITOR button on the Monitor panel. All optod
 NOTE: Depending on the subject’s hair characteristics (e.g., braids, thick and dark hair), it is possible that not all optodes will be satisfactorily coupled to the scalp even after prolonged adjustment.
 
 Fun fact: During one of our experiment, a optode was marked uncoupled even after parting hair meticulously, and it turned out that the corresponding 860 nm LED was burnt. Hard to diagnose that with naked eye!
+
+#### Channel-level Quality
+
+All optical channels (i.e., links between sources and detectors) are colored in either GREEN (good quality) or RED (bad quality). 
 
 ## Digitizing Optodes with Polhemus Patriot
 
