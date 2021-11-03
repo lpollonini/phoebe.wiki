@@ -42,9 +42,9 @@ In addition, PHOEBE can be interfaced with **Polhemus Patriot** for a [guided di
 
 # Use
 
-* [Installation and First Time Use](Installation)
+## Installation and First Time Use
 
-* Loading an fNIRS probe
+## Loading an fNIRS probe
 
 PHOEBE requires pre-loading some information about the optical probe to monitor the quality of the incoming fNIRS data. Unlike previous versions of PHOEBE, this information consists only of the 3D location of all optodes (sources, detectors) and fiducial points, and it can be provided in different ways:
 
@@ -54,9 +54,9 @@ Loading a TXT file containing all 3D locations created with the user-friendly po
 
 Creating a new layout by digitizing optodes and fiducial points using Polhemus Patriot. After digitizing, PHOEBE will save the locations in AtlasViewer TXT format.
 
-* [Monitoring Scalp Coupling of fNIRS Optodes](Monitoring)
+## Monitoring Scalp Coupling of fNIRS Optodes
 
-* [Digitizing Optodes with Polhemus Patriot](Digitization)
+## Digitizing Optodes with Polhemus Patriot
 
 # Bugs and Feature Requests
 
