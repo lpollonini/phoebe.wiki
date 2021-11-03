@@ -1,8 +1,6 @@
-# Loading an fNIRS probe #
+PHOEBE requires pre-loading some information about the optical probe to monitor the quality of the incoming fNIRS data. Unlike previous versions of PHOEBE, this information consists only of the 3D location of all optodes (sources, detectors) and fiducial points, and it can be provided in three different ways:
 
-If a probe is preset during first time use, the GUI will show one or two head models with the locations of all optodes.  The probe layout can be changed by:
-
-* performing a new optodes digitization with Polhemus Patriot;
+* loading a TXT file 
 
 * loading a previously digitized layout by selecting the menu Probe->Load;
 
