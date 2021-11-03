@@ -62,13 +62,12 @@ PHOEBE requires pre-loading some information about the optical probe to monitor 
 
 * Creating a new layout by digitizing optodes and fiducial points using Polhemus Patriot. After digitizing, PHOEBE will save the locations in AtlasViewer TXT format.
 
-## Monitoring Scalp Coupling of fNIRS Optodes
+## Monitoring Quality of fNIRS Data
 
-This section describes the step-by-step procedure for using PHOEBE during the preparation of a subject for an fNIRS experiment. Instrument-specific tasks are noted inline.
+After fitting the participant with an fNIRS headgear with geometrical layout consistent with the probe loaded in PHOEBE, the quality of the incoming fNIRS can be measured and monitored in real time.
 
-Obviously, the first step is to fit the subject with an fNIRS headgear which geometrical layout is consistent with the loaded probe. Originally, PHOEBE was developed as a tool to facilitate placing all optodes in headgear at once, thus saving substantial time. However, if no time constraints exist, optodes can be placed individually after parting hair underneath.
-
-Launch the instrument software, perform an instrument calibration to optimize light emission and detection levels on all optodes and start streaming data via LSL. See instructions for specific instruments.
+### Start data collection
+PHOEBE captures data streamed by any fNIRS instrument via LSL. To setup LSL streaming, please refer to the operating manual of the instrument. It is critical that users stream either *raw* or *optical density (OD)* data, in addition to any other measures of interest (e.g., HbO/HbR, EEG, accelerometer/gyro, etc.) Launch the instrument software, perform an instrument calibration to optimize light emission and detection levels on all optodes and start streaming data via LSL. 
 
 Launch PHOEBE and click the START MONITOR button on the Monitor panel. All optodes are now colored according to the following scheme:
 
