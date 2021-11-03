@@ -40,7 +40,7 @@ and we are currently developing extensions to:
 
 In addition, PHOEBE can be interfaced with **Polhemus Patriot** for a [guided digitization](Digitization) of all optodes and fiducial points in the **MNI space**. 
 
-# Use
+# Using PHOEBE
 
 ## Installation
 
