@@ -42,7 +42,7 @@ In addition, PHOEBE can be interfaced with **Polhemus Patriot** for a [guided di
 
 # Use
 
-## Installation and First Time Use
+## Installation
 
 ## Loading an fNIRS probe
 
