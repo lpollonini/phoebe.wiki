@@ -2,6 +2,6 @@ PHOEBE requires pre-loading some information about the optical probe to monitor 
 
 * Loading a TXT file containing all 3D locations formatted according to [Homer/AtlasViewer](http://homer-fnirs.org/faq/#digptstxt) (i.e., the typical ***digpts.txt***) 
 
-* Loading a TXT file containing all 3D locations created with the user-friendly point-and-click tool [NIRSite](https://support.nirx.de/software) by NIRx (login required to download).
+* Loading a TXT file containing all 3D locations created with the user-friendly point-and-click tool [NIRSite](https://support.nirx.de/software) by NIRx (login required to download). The latest version of NIRSite saves locations in both Homer format and NIRX-specific format.
 
 * Creating a new layout by digitizing optodes and fiducial points using Polhemus Patriot. After digitizing, PHOEBE will save the locations in AtlasViewer TXT format.
