@@ -72,11 +72,11 @@ Launch the instrument software, perform an instrument calibration to optimize li
 
 Launch PHOEBE and click the START MONITOR button on the Monitor panel. All optodes are now colored according to the following scheme:
 
-GREEN (sufficient scalp coupling): these optodes do not need to be adjusted.
+* GREEN (sufficient scalp coupling): these optodes do not need to be adjusted.
 
-RED (insufficient scalp coupling): these optodes need to be adjusted manually until their color turns green or possibly yellow (see below). An improved scalp coupling is usually achieved by wiggling the optode in attempt to penetrate the hair layer, or by manually parting the hair underneath.
+* RED (insufficient scalp coupling): these optodes need to be adjusted manually until their color turns green or possibly yellow (see below). An improved scalp coupling is usually achieved by wiggling the optode in attempt to penetrate the hair layer, or by manually parting the hair underneath.
 
-YELLOW (undetermined scalp status): in certain cases, the coupling status of an optode cannot be determined when paired to one or more red optodes in an optical channel(s) (see our paper for more details and an example). To resolve the status of yellow optodes, the neighboring red optodes must be adjusted first. As soon as red optodes become coupled to the scalp and their color turns green, the actual coupling status of all linked yellow optodes will be determined, hence turning green or red.
+* YELLOW (undetermined scalp status): in certain cases, the coupling status of an optode cannot be determined when paired to one or more red optodes in an optical channel(s) (see our paper for more details and an example). To resolve the status of yellow optodes, the neighboring red optodes must be adjusted first. As soon as red optodes become coupled to the scalp and their color turns green, the actual coupling status of all linked yellow optodes will be determined, hence turning green or red.
 
 NOTE: Depending on the subject’s hair characteristics (e.g., braids, thick and dark hair), it is possible that not all optodes will be satisfactorily coupled to the scalp even after prolonged adjustment.
 
