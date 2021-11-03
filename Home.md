@@ -25,6 +25,8 @@ PHOEBE achieves an optimum trade-off between these approaches by:
 
 * Displaying the ***scalp coupling status of all optodes on a head model***, so to guide the experimenter to a quick and intuitive adjustment.
 
+More traditionally, PHOEBE also allows to assess the quality of individual optical channels (source-detector pairings), as opposed to individual optodes.
+
 # Compatibility with fNIRS instruments
 
 PHOEBE uses LSL (Lab Streaming Layer) to capture and process data for quality assessment, hence any fNIRS instrument with LSL capability can be interfaced with PHOEBE. At this time, we have successfully tested PHOEBE with the following instruments/software:
