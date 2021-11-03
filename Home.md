@@ -2,8 +2,9 @@
 
 **PHOEBE** (Placing Headgear Optodes Efficiently Before Experiment) is a MATLAB GUI application that measures and displays **the optical coupling between fNIRS optodes and the scalp of a subject in real time**.
 
-The primary goal of PHOEBE is to help the experimenter optimize signal quality of fNIRS headgear in a time efficient manner. Details on the methods used to quantify the scalp-optode coupling is described in the paper linked at the bottom of this page.
-
+The primary goal of PHOEBE is to help the experimenter optimize signal quality of fNIRS headgear in a time efficient manner **prior to** an fNIRS recording. For an assessment of data quality **after** recordings, please take a look at [QT-NIRS](https://github.com/lpollonini/qt-nirs). Both PHOEBE and QT-NIRS share the same quality assessment metrics (Scalp Coupling Index and Peak Spectral Power).
+ 
+Details on the methods used to quantify the scalp-optode coupling is described in the paper linked at the bottom of this page.
 
 
 # Why using PHOEBE?
@@ -23,13 +24,16 @@ PHOEBE achieves an optimum trade-off between these approaches by:
 
 * Displaying the ***scalp coupling status of all optodes on a head model***, so to guide the experimenter to a quick and intuitive adjustment.
 
-#Compatibility with fNIRS instruments
+# Compatibility with fNIRS instruments
 
-At this time, PHOEBE is compatible with the following instruments:
+PHOEBE uses LSL (Lab Streaming Layer) to capture and process data for quality assessment, hence any fNIRS instrument with LSL capability can be interfaced with PHOEBE. At this time, we have successfully tested PHOEBE with the following instruments/software:
 
-* [NIRx NIRScout](NIRx)
+* NIRx NIRScout/NIRStar
 
-but it can be expanded to work with any fNIRS instrument that can stream data using [LSL (Lab Streaming Layer)](https://github.com/sccn/labstreaminglayer). We are happy to work with hardware developers interested in interfacing with PHOEBE (see *Feature Requests* below).
+and we are currently developing extensions to:
+
+* NIRx NIRSport/Aurora
+* Artinis Brite/OxySoft  
 
 In addition, PHOEBE can be interfaced with **Polhemus Patriot** for a [guided digitization](Digitization) of all optodes and fiducial points in the **MNI space**. 
 
