@@ -102,8 +102,7 @@ Please visit [this page](Digitization) for more on how to digitize optodes posit
 
 # Bugs and Feature Requests
 
-
-To report bugs and suggest additional features, please click on the [*Issues*](https://github.com/lpollonini/phoebe/issues) link on the left sidebar or contact me directly at [lpollonini@uh.edu](mailto:lpollonini@uh.edu). 
+To report bugs and suggest additional features, please use the [*Issues*](https://github.com/lpollonini/phoebe/issues) page. 
 
 # Developers
 
