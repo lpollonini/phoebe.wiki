@@ -50,7 +50,7 @@ Unlike its previous version, PHOEBE no longer asks a series of questions to prop
 
 Also, PHOEBE no longer requires a source-detector pairings file to be loaded upfront. Optode locations can be provided either through a text file in Homer/AtlasViewer formats, or can be acquired on the spot through a Polhemus Patriot digitizer.
 
-All PHOEBE settings (e.g., default probe path, GUI options, digitizer options) are saved in the file init.mat as soon as they are changed or upon closing the application, and will remain in place for the next session of PHOEBE. It recommended not to alter the content of init.mat to avoid malfunctions. NOTE: in the near future, we will transition to a JSON file for an easier maintenance.
+All PHOEBE settings (e.g., default probe path, GUI options, digitizer options) are saved in the file **settings.json** as soon as they are changed or upon closing the application, and will remain in place for the next session of PHOEBE.
 
 ## Loading an fNIRS probe
 
