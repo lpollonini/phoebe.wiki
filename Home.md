@@ -98,6 +98,8 @@ All optical channels (i.e., links between sources and detectors) are colored in 
 
 ## Digitizing Optodes with Polhemus Patriot
 
+Please visit [this page](Digitization) for more on how to digitize optodes positions using Polhemus Patriot.
+
 # Bugs and Feature Requests
 
 
