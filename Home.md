@@ -106,9 +106,8 @@ To report bugs and suggest additional features, please use the [*Issues*](https:
 
 # Developers
 
-PHOEBE has been coded mainly by **Luca Pollonini**, Ph.D. with contributions by **Jonathan Perry**, M.S. with the [Optical BioImaging Lab at the University of Houston](https://www.uh.edu/tech/pollonini/).
+PHOEBE has been coded by **Luca Pollonini**, Ph.D., **Jonathan Perry**, M.S., Samuel Montero-Hernandez, PhD. and Raian Ferdous, B.S. with the [Optical BioImaging Lab at the University of Houston](https://www.uh.edu/tech/pollonini/).
 
-We acknowledge the grateful collaborative support of **Heather Bortfeld**, Ph.D. at University of California, Merced and **John Oghalai**, M.D. at University of Southern California - Keck School of Medicine, without whom PHOEBE could not have been possible.
 
 # Citations
 
